@@ -4,7 +4,7 @@ This project is a code to image converter built using Next.js and various depend
 
 ## Demo
 
-You can try out the live demo of the Code to Image project [here](https://codetoimg-seven.vercel.app/).
+You can try out the live demo of the Code to Image project [here](https://codetoimg.falakgala.dev/).
 
 ## Features
 
