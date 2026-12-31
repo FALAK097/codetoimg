@@ -2,10 +2,6 @@
 
 This project is a code to image converter built using Next.js and various dependencies to provide features such as changing language color of code, theme selector, padding adjustment, and exporting PNG images.
 
-## Demo
-
-You can try out the live demo of the Code to Image project [here](https://codetoimg.falakgala.dev/).
-
 ## Features
 
 - Convert code to image.
